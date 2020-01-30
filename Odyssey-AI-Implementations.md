@@ -96,10 +96,10 @@
 
 # Card 9
 - Shootout
-    - P2 only (outlaws)
+    - P2 (outlaws)
     - shootout overlay
 - Dog fight
-    - P2 only
+    - P2
     - overlay?
 - Collateral Damage
     - P1 (civilian)
