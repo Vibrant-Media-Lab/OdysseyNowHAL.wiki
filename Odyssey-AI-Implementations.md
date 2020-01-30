@@ -49,9 +49,6 @@
 - Football: Running
     - ??
     - overlay?
-- Invasion
-    - ??
-    - overlay?
 
 # Card 5
 - Submarine
@@ -59,9 +56,6 @@
     - overlay?
 - Elevator, Home Alone variant
     - ?? (burglar)
-    - overlay?
-- Invasion
-    - ??
     - overlay?
 - Soccer
     - P1 & P2
@@ -71,9 +65,6 @@
     - track overlay
 
 # Card 6
-- Invasion
-    - ??
-    - overlay?
 - Roulette
     - ??
     - overlay?
