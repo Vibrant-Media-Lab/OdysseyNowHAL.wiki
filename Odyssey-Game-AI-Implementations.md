@@ -46,6 +46,12 @@
 - Zoo Breakout
     - P1 (zookeeper)
     - overlay?
+- Football: Running
+    - ??
+    - overlay?
+- Invasion
+    - ??
+    - overlay?
 
 # Card 5
 - Submarine
@@ -54,8 +60,23 @@
 - Elevator, Home Alone variant
     - ?? (burglar)
     - overlay?
+- Invasion
+    - ??
+    - overlay?
+- Soccer
+    - P1 & P2
+    - overlay?
 
 # Card 6
+- Invasion
+    - ??
+    - overlay?
+- Roulette
+    - ??
+    - overlay?
+- States
+    - ??
+    - overlay?
 
 # Card 7
 - Volleyball
