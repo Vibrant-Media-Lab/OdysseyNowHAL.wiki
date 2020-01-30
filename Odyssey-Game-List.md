@@ -20,6 +20,15 @@
         - Team together
         - Opposite side goalies
     - overlay?
+- Football: Passing
+    - ??
+    - overlay?
+- Kicking
+    - ??
+    - overlay?
+- Analogic
+    - ??
+    - overlay
 
 # Card 4
 - Cat and Mouse
