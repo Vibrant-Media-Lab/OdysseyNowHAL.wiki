@@ -66,6 +66,9 @@
 - Soccer
     - P1 & P2
     - overlay?
+- Wipeout
+    - P1 & P2
+    - track overlay
 
 # Card 6
 - Invasion
